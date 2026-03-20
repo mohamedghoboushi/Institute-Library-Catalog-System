@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>search1</class>
+ <widget class="QDialog" name="search1">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>774</width>
+    <height>516</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>120</x>
+     <y>40</y>
+     <width>371</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>DejaVu Sans Mono</family>
+     <pointsize>28</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string>Search Data Books</string>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="comboBox">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>110</y>
+     <width>271</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>110</y>
+     <width>191</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="placeholderText">
+    <string>enter the data you want to search</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>180</y>
+     <width>131</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>DejaVu Sans</family>
+    </font>
+   </property>
+   <property name="text">
+    <string>Search</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>270</y>
+     <width>701</width>
+     <height>181</height>
+    </rect>
+   </property>
+   <column>
+    <property name="text">
+     <string>private number</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>public number</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string> characteristics of the scientific field</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>cource code</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>subject headings</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>book contents</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>title</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>outher</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>mutual outher</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>publisher</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>place of publication</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>publication date</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>edition number</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>international number</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>language</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>section</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>type</string>
+    </property>
+   </column>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

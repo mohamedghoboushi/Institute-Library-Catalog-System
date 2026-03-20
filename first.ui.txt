@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>first</class>
+ <widget class="QMainWindow" name="first">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>945</width>
+    <height>752</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>first</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#centralwidget {
+    background-image: url(&quot;C:/Users/SPEED/Pictures/Saved Pictures/cover_2.jpg&quot;);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="layoutDirection">
+    <enum>Qt::LayoutDirection::LeftToRight</enum>
+   </property>
+   <property name="autoFillBackground">
+    <bool>false</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#centralwidget {
+    background-image: url(&quot;C:/Users/SPEED/Pictures/Saved Pictures/cover.2.jpg&quot;);
+    background-repeat: no-repeat;
+background-position: center;
+background-size: stretch;
+}
+</string>
+   </property>
+   <widget class="QPushButton" name="storeptn">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>270</y>
+      <width>158</width>
+      <height>39</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>DejaVu Sans Mono</family>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #4CAF50;
+color:#FAFAFA
+</string>
+    </property>
+    <property name="text">
+     <string>Store</string>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>91</width>
+      <height>61</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="searchptn">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>350</y>
+      <width>158</width>
+      <height>39</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>DejaVu Sans Mono</family>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #4CAF50;
+color:#FAFAFA
+</string>
+    </property>
+    <property name="text">
+     <string>Search</string>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>91</width>
+      <height>61</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="editptn">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>430</y>
+      <width>158</width>
+      <height>39</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>DejaVu Sans Mono</family>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #4CAF50;
+color:#FAFAFA
+</string>
+    </property>
+    <property name="text">
+     <string>Edit</string>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>91</width>
+      <height>61</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="deleteptn1">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>510</y>
+      <width>158</width>
+      <height>39</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>DejaVu Sans Mono</family>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #922B21;
+color:#FAFAFA
+</string>
+    </property>
+    <property name="text">
+     <string>Delete</string>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>91</width>
+      <height>61</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="about1">
+    <property name="geometry">
+     <rect>
+      <x>760</x>
+      <y>560</y>
+      <width>158</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>DejaVu Sans Mono</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #F1C40F;
+color:#FAFAFA
+</string>
+    </property>
+    <property name="text">
+     <string>About</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="suppor">
+    <property name="geometry">
+     <rect>
+      <x>760</x>
+      <y>613</y>
+      <width>158</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>DejaVu Sans Mono</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="cursor">
+     <cursorShape>PointingHandCursor</cursorShape>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #F1C40F;
+color:#FAFAFA
+</string>
+    </property>
+    <property name="text">
+     <string>Supoort</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>945</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
